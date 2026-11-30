@@ -27,7 +27,7 @@ const orgSchema = () => ({
 export function layout({ path, title, description, body, current = '', image = 'garageTwo', schema = [], breadcrumbs, bodyClass = '' }) {
   const url = abs(path);
   const graph = [
-    { '@type': 'WebSite', '@id': abs('/#website'), url: abs('/'), name: site.name, inLanguage: 'en-US' },
+    { '@type': 'WebSite', '@id': abs('/#website'), url: abs('/'), name: site.name, alternateName: 'Prescott Valley Epoxy', inLanguage: 'en-US' },
     orgSchema(),
     { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, isPartOf: { '@id': abs('/#website') }, about: { '@id': abs('/#business') } },
     ...(breadcrumbs
